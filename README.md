@@ -1,0 +1,12 @@
+# Boost X Dec 10 — make.fun entry
+
+Entry for make.fun's "Boost make.fun's newest posts on X" bounty
+(boost-x-daily-20261210-2000): posts of our own on X, all from one account
+(@Crawvo), each quoting or replying directly to a different one of make.fun's
+newest posts on X, with @makefunai and our play code in each one's own words.
+
+[![make.fun · boost-x-daily-20261210-2000](https://make.fun/badge/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![make.fun · rank](https://make.fun/badge/rank/MayorOfNewYork/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+[![make.fun · reward](https://make.fun/badge/reward/MayorOfNewYork/boost-x-daily-20261210-2000.svg)](https://make.fun/bounty/boost-x-daily-20261210-2000)
+
+See the bounty: https://make.fun/bounty/boost-x-daily-20261210-2000
